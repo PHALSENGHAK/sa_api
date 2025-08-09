@@ -8,7 +8,7 @@ use OpenApi\Annotations as OA;
 
 /**
  * @OA\Info(
- *     title="FakeStore API",
+ *     title="API",
  *     version="1.0.0"
  * )
  *
